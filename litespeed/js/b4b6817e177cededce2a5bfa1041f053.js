@@ -1,0 +1,2 @@
+jQuery(document).ready(function(e){e(".site-container").fitVids()})
+;
